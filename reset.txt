@@ -1,1 +1,2 @@
 reset test 1
+reset test 2
